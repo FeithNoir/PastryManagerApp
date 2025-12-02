@@ -1,0 +1,5 @@
+{
+  "name": "Pastry Manager",
+  "description": "Frontend application for managing pastry ingredients, connected to a Spring Boot backend.",
+  "requestFramePermissions": []
+}
